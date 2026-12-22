@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Priya ♡</title>
+<style>
+:root{--pink:#f8cddd;--rose:#bd668b;--ink:#75445b;--cream:#fff8fb}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:radial-gradient(circle at 15% 15%,#fff 0 2px,transparent 3px),linear-gradient(145deg,#fff4f8,#f9d9e7 55%,#fcecf2);overflow-x:hidden}
+main{width:min(920px,92%);margin:28px auto 50px;text-align:center}
+.card{position:relative;padding:clamp(24px,6vw,58px) clamp(18px,5vw,48px);border:1px solid #fff;border-radius:30px;background:#fff9fcdf;box-shadow:0 18px 55px #a85e7b22;overflow:hidden}
+.eyebrow{font:600 12px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#bd7895}
+h1{font-size:clamp(42px,9vw,76px);line-height:1.05;margin:14px 0;color:#b85f85}
+h2{font-size:clamp(24px,5vw,34px);color:#b85f85;margin:8px 0 18px}
+p{font-size:clamp(17px,3.5vw,20px);line-height:1.7;margin:12px auto;max-width:650px}
+.subtitle{font-style:italic;color:#9a637c}
+button{border:0;border-radius:999px;padding:14px 24px;margin:12px 6px;background:#c66f94;color:white;font-size:15px;cursor:pointer;box-shadow:0 7px 18px #c66f9440}
+button.secondary{background:#f3d5e1;color:#8b4d69}
+.page{display:none;animation:rise .7s ease both}.page.active{display:block}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.heart{font-size:40px;display:inline-block;animation:pulse 1.5s infinite}
+@keyframes pulse{50%{transform:scale(1.18)}}
+.bow{font-size:38px;animation:sway 2.5s ease-in-out infinite;display:inline-block}
+@keyframes sway{50%{transform:rotate(10deg)}}
+.sparkle{position:fixed;pointer-events:none;opacity:.55;animation:float 8s linear infinite;font-size:20px}
+@keyframes float{from{transform:translateY(110vh) rotate(0)}to{transform:translateY(-15vh) rotate(300deg)}}
+.note{background:#fff0f6;border:1px dashed #e6a9c2;border-radius:20px;padding:22px;margin:22px auto;max-width:650px}
+.footer{font:12px Arial,sans-serif;letter-spacing:2px;color:#ad7890;margin-top:25px}
+</style>
+</head>
+<body>
+<div class="sparkle" style="left:8%;animation-delay:-2s">♡</div><div class="sparkle" style="left:25%;animation-delay:-5s">✦</div><div class="sparkle" style="left:78%;animation-delay:-1s">♡</div><div class="sparkle" style="left:91%;animation-delay:-6s">✧</div>
+<main><div class="card">
+<section class="page active" id="p1">
+<div class="bow">🎀</div><div class="eyebrow">A tiny surprise, made with love</div>
+<h1>Happiest Birthday,<br>Priya! ♡</h1>
+<p class="subtitle">A little website for my favourite little human.</p>
+<div class="heart">💗</div><p>Ready for your birthday surprise?</p>
+<button onclick="show(2)">Open your surprise ✨</button>
+</section>
+<section class="page" id="p2">
+<div class="eyebrow">Chapter one · the birthday girl</div><h2>Oyeee Nive! 🥹</h2>
+<p>Happy Birthday meri chhoti si drama queen! 🎂</p>
+<p>Aaj ka din sirf tera hai, so enjoy kar, खूब हँस, cake kha aur apni saari cute si wishes maang le.</p>
+<p>Waise tu kabhi-kabhi itni annoying hoti hai ki kya hi bolun… but tere bina ghar ki رونak hi missing ho jaati. 😂💗</p>
+<button onclick="show(3)">Next page 💌</button>
+</section>
+<section class="page" id="p3">
+<div class="eyebrow">Chapter two · from your brother</div><h2>Ek chhoti si baat…</h2>
+<div class="note">
+<p>Maybe main har baar bol nahi paata, but tu mere liye genuinely bahut special hai.</p>
+<p>Hamari silly fights, random hasi, teasing aur chhoti-chhoti memories — sab mere favourite hain.</p>
+<p>Main perfect bhai nahi hoon, but I’ll always cheer for you. Apne dreams follow karna, khud par believe rakhna, aur apni smile kabhi mat khona. 🫶🏻</p>
+</div>
+<button onclick="show(4)">One last thing ♡</button>
+</section>
+<section class="page" id="p4">
+<div class="eyebrow">Chapter three · forever your brother</div><div class="heart">🫶🏻</div>
+<h2>My little sister, my forever teammate.</h2>
+<p>Chahe tu kitni bhi badi ho jaaye, mere liye tu hamesha meri chhoti si behen rahegi.</p>
+<p>May this year bring you loads of happiness, confidence, good friends, beautiful memories and every little thing that makes you smile.</p>
+<h1 style="font-size:clamp(34px,7vw,56px)">Love you, Priya! 💗</h1>
+<p class="subtitle">Stay cute. Stay silly. Keep shining.</p>
+<button class="secondary" onclick="show(1)">Read it again ↻</button>
+</section>
+</div><div class="footer">MADE WITH ♡ BY YOUR ANNOYING BROTHER</div></main>
+<script>
+function show(n){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById('p'+n).classList.add('active');window.scrollTo({top:0,behavior:'smooth'});}
+</script>
+</body></html>
